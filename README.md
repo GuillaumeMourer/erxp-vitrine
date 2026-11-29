@@ -19,9 +19,9 @@ Lecture seule par défaut. Dans les réglages, on autorise colonne par colonne l
 
 Quand la liste affichée est raccourcie, une fenêtre paginée donne accès à l'ensemble.
 
-![Tous les résultats, thème clair](images/pc-tous.jpg)
+![Tous les résultats](images/pc-tous.jpg)
 
-### Sur iPhone, en thème clair ou sombre
+### Sur iPhone
 
 <p>
   <img src="images/iphone-accueil.jpg" width="250" alt="Accueil sur iPhone">
