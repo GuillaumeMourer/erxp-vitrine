@@ -6,22 +6,20 @@ Posez une question métier, obtenez un tableau ou un graphique tiré de votre ba
 
 ![Survol d'un code ERP](images/survol.jpg)
 
-## Nouveautés
-
-### Modifier une donnée depuis le tableau
+## Modifier une donnée depuis le tableau
 
 Lecture seule par défaut. Dans les réglages, on autorise colonne par colonne la modification de petits champs texte (libellés, notes, adresses). Chaque changement demande une confirmation.
 
 ![Réglages des colonnes modifiables](images/pc-reglages.jpg)
 ![Confirmation avant modification](images/pc-confirm.jpg)
 
-### Tous les résultats
+## Tous les résultats
 
 Quand la liste affichée est raccourcie, une fenêtre paginée donne accès à l'ensemble.
 
 ![Tous les résultats](images/pc-tous.jpg)
 
-### Sur iPhone
+## Sur iPhone
 
 <p>
   <img src="images/iphone-accueil.jpg" width="250" alt="Accueil sur iPhone">
