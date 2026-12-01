@@ -1,10 +1,41 @@
 # ERxP — interrogez votre ERP en français
 
-Posez une question métier, obtenez un tableau ou un graphique tiré de votre base.
+Posez une question métier, obtenez un tableau ou un graphique tiré de votre base, puis envoyez-le ou programmez-le en rapport.
 
 > Ce dépôt présente le produit. Le code source n'est pas publié.
 
 ![Survol d'un code ERP](images/survol.jpg)
+
+## Ce que fait ERxP
+
+- **Questions en français** : pas de menu, pas de filtre à régler. Les questions fréquentes sont rangées par métier (direction, commercial, production, achats et stock) et se lancent d'un clic.
+- **Requêtes enregistrées** : une question déjà posée est rejouée directement sur la base, sans appel au modèle. Les valeurs de la question (code article, client, mois, année, durée…) sont reconnues et remplacées dans la requête.
+- **Tableaux et graphiques** : courbe, barres ou camembert, au choix, mémorisé par question.
+- **Choix et ordre des colonnes** : on coche ce qu'on veut voir et on les range ; le choix est repris dans les PDF, les e-mails et les rapports.
+- **Rapports composés** : plusieurs questions enregistrées assemblées en blocs, avec des périodes glissantes, un PDF et un envoi programmé.
+- **PDF et e-mail** : chaque réponse s'exporte en PDF ou se programme (« Automatiser »), avec aperçu avant envoi.
+- **Lecture d'abord** : la base est interrogée en lecture seule ; la modification de petits champs texte est désactivée par défaut et demande une confirmation.
+- **Sur iPhone** : même application, adaptée à l'écran.
+
+## Choisir ses colonnes
+
+Au-delà de sept colonnes, les six premières sont affichées ; le bouton « Colonnes » permet de cocher, décocher et ordonner. Quand des colonnes sont masquées, les PDF et les rapports le mentionnent.
+
+![Choix des colonnes](images/pc-colonnes.jpg)
+
+<p>
+  <img src="images/iphone-colonnes.jpg" width="250" alt="Choix des colonnes sur iPhone">
+</p>
+
+## Composer un rapport
+
+Chaque bloc reprend une question enregistrée : chiffre, liste ou graphique, largeur, période. Une période « glissante » met le rapport à jour à chaque envoi. Un rapport peut être enregistré, exporté en PDF ou programmé (chaque jour, semaine, mois, ou une fréquence personnalisée).
+
+![Composer un rapport](images/pc-rapport.jpg)
+
+Aperçu du rapport tel qu'il sera envoyé :
+
+![Aperçu du rapport](images/pc-rapport-apercu.jpg)
 
 ## Modifier une donnée depuis le tableau
 
@@ -29,19 +60,23 @@ Quand la liste affichée est raccourcie, une fenêtre paginée donne accès à l
 
 ## Exemples de questions
 
-- OF en cours : avancement par famille et retard accumulé
-- Taux de service par client sur 6 mois
+- Chiffre d'affaires des douze derniers mois, mois par mois
+- Qui paie bien au-delà du délai accordé ?
+- Quels gros clients n'ont plus commandé depuis deux mois ?
+- Quels composants manquants bloquent le plus d'ordres de fabrication ?
+- Que nous coûte la non-qualité, par cause ?
 - Stock dormant depuis plus de 6 mois et valeur immobilisée
 
 ## Principe
 
-Question en français → recherche dans le cache ou génération SQL à partir du schéma → exécution sur la base → tableau et graphique.
+Question en français → recherche dans les requêtes enregistrées, ou génération SQL à partir du schéma → exécution sur la base → tableau, graphique, PDF ou rapport.
 
 Le modèle peut tourner en local ; une API cloud est possible si la configuration l'autorise.
 
 ## État
 
-- Aujourd'hui : questions en langage naturel ; modification de petits champs texte, désactivée par défaut (base SQLite).
+- Aujourd'hui : questions en langage naturel, requêtes enregistrées à variables, graphiques, choix des colonnes, rapports composés et programmés, PDF ; modification de petits champs texte désactivée par défaut. Démonstration sur base SQLite ; d'autres moteurs de base sont en préparation.
+- À valider avec un premier client : branchement sur une base réelle, envoi des e-mails.
 - Feuille de route : préparation de devis, commandes et OF, avec validation humaine.
 
 Les données et entreprises visibles dans les exemples sont fictives.
