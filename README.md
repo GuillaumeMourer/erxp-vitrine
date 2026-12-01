@@ -23,10 +23,6 @@ Au-delà de sept colonnes, les six premières sont affichées ; le bouton « Col
 
 ![Choix des colonnes](images/pc-colonnes.jpg)
 
-<p>
-  <img src="images/iphone-colonnes.jpg" width="250" alt="Choix des colonnes sur iPhone">
-</p>
-
 ## Composer un rapport
 
 Chaque bloc reprend une question enregistrée : chiffre, liste ou graphique, largeur, période. Une période « glissante » met le rapport à jour à chaque envoi. Un rapport peut être enregistré, exporté en PDF ou programmé (chaque jour, semaine, mois, ou une fréquence personnalisée).
@@ -57,6 +53,11 @@ Quand la liste affichée est raccourcie, une fenêtre paginée donne accès à l
   <img src="images/iphone-edition.jpg" width="250" alt="Modification d'une cellule sur iPhone">
   <img src="images/iphone-tous.jpg" width="250" alt="Tous les résultats sur iPhone">
 </p>
+<p>
+  <img src="images/iphone-colonnes.jpg" width="250" alt="Choix des colonnes sur iPhone">
+  <img src="images/iphone-rapport.jpg" width="250" alt="Composer un rapport sur iPhone">
+  <img src="images/iphone-rapport-apercu.jpg" width="250" alt="Aperçu du rapport sur iPhone">
+</p>
 
 ## Exemples de questions
 
@@ -75,7 +76,7 @@ Le modèle peut tourner en local ; une API cloud est possible si la configuratio
 
 ## État
 
-- Aujourd'hui : questions en langage naturel, requêtes enregistrées à variables, graphiques, choix des colonnes, rapports composés et programmés, PDF ; modification de petits champs texte désactivée par défaut. Démonstration sur base SQLite ; d'autres moteurs de base sont en préparation.
+- Aujourd'hui : questions en langage naturel, requêtes enregistrées à variables, graphiques, choix des colonnes, rapports composés et programmés, PDF ; modification de petits champs texte désactivée par défaut. Démonstration sur base SQLite.
 - À valider avec un premier client : branchement sur une base réelle, envoi des e-mails.
 - Feuille de route : préparation de devis, commandes et OF, avec validation humaine.
 
