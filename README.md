@@ -1,6 +1,6 @@
 # ERxP, l'assistant conversationnel de votre ERP
 
-Posez une question métier en français. ERxP lit la base de votre ERP et répond par un tableau, un graphique ou un dossier de suivi. Il peut ensuite vous l'envoyer en rapport ou vous prévenir par WhatsApp quand quelque chose de nouveau apparaît.
+Posez une question métier en français. ERxP lit la base de votre ERP et répond par un tableau, un graphique ou un dossier de suivi. Il peut ensuite vous l'envoyer en rapport ou vous prévenir par WhatsApp quand un élément nouveau apparaît ou qu'un dossier important avance.
 
 > Ce dépôt présente le produit. Le code source n'est pas publié.
 > Toutes les captures viennent d'une base de démonstration : entreprises et chiffres sont fictifs.
@@ -36,7 +36,7 @@ Les règles propres à l'entreprise (ce qu'est un retard, un stock dormant) sont
 
 ## Suivre un dossier
 
-« Où en est l'OF OF000083 ? » : ERxP remonte la chaîne (commande, composants, achats, stock), signale ce qui bloque et propose la prochaine étape. Le même suivi existe pour les commandes clients, les commandes fournisseurs et les factures.
+« Où en est l'OF OF000083 ? » : ERxP remonte la chaîne (commande, composants, achats, stock), signale ce qui bloque et propose la prochaine étape. Le même suivi existe pour les commandes clients, les commandes fournisseurs et les factures. Un OF ou une commande client peut aussi être [surveillé par WhatsApp](#alertes-whatsapp).
 
 ![Suivi d'un ordre de fabrication](videos/suivi-of.gif)
 
@@ -67,7 +67,21 @@ Les règles propres à l'entreprise (ce qu'est un retard, un stock dormant) sont
 
 ## Alertes WhatsApp
 
-Sur n'importe quelle réponse, « Surveiller » relit la demande à intervalle régulier (de 5 minutes à une fois par jour). Un message WhatsApp part **seulement quand un nouvel élément apparaît** : une commande en retard de plus, un OF qui dérape. Rien n'est envoyé si rien n'a changé.
+**Un dossier, une commande, un ordre de fabrication est particulièrement important pour vous ? Soyez alerté en temps réel de son avancement.**
+
+### Suivre un dossier
+
+Depuis le suivi d'une commande client, d'un OF ou d'une offre, « Surveiller » envoie un message WhatsApp quand le dossier change :
+
+- **toute l'évolution** : changement de statut, date prévue déplacée, avancement de la fabrication, livraison, facture ;
+- ou **seulement les blocages** (retard, composant manquant, facture échue), et leur levée ; pour une offre, aussi son issue ;
+- en option, **l'alerte d'immobilité** : rien n'a bougé depuis 3, 5, 10, 15 ou 30 jours.
+
+### Surveiller une demande
+
+Sur une réponse en tableau, « Surveiller » signale chaque **nouvel élément** : une commande en retard de plus, un OF qui dérape.
+
+Dans les deux cas, ERxP relit la base au rythme choisi, de toutes les 5 minutes à une fois par jour, et n'envoie rien s'il n'y a rien à signaler.
 
 ![Activer une alerte](videos/alerte-whatsapp.gif)
 
