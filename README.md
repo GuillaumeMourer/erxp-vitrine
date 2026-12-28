@@ -133,14 +133,14 @@ Question en français
 
 Je suis Guillaume Mourer, développeur web (PHP, JavaScript, .NET, Linux) installé à Strasbourg, orienté conseil en intelligence artificielle (GM IA Solutions).
 
-Je déploie ERxP moi-même chez le client :
+Mes prestations ne se limitent pas à ERxP :
 
-1. **Cadrage** : les questions que vos équipes se posent vraiment, et vos règles métier.
-2. **Branchement** sur votre base et apprentissage de votre schéma et de votre vocabulaire.
-3. **Demandes, tableaux de bord et rapports** adaptés à chaque métier.
-4. **Prise en main**, puis ajustements à l'usage.
+- **Conseil et cadrage** : repérer les tâches où l'IA apporte un vrai gain, choisir les outils et les modèles en tenant compte du coût et de la confidentialité.
+- **Accompagnement des équipes au quotidien** : intégrer les outils d'IA dans le travail réel de chacun, pour gagner en productivité et en confort.
+- **Systèmes agentiques sur mesure** : des agents aux droits limités, avec une validation humaine quand une action engage l'entreprise.
+- **Intégration et développement** : questions en langage naturel sur vos données, recherche dans vos documents, rapports et alertes automatiques, applications web.
 
-Au-delà d'ERxP : questions en langage naturel sur vos données, automatisation de rapports et d'alertes, agents IA.
+ERxP en est la démonstration. Pour le mettre en place chez vous, je le déploie moi-même : cadrage des questions et des règles métier, branchement sur votre base, demandes et rapports par métier, prise en main.
 
 ## Contact
 
