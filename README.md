@@ -1,86 +1,146 @@
-# ERxP — interrogez votre ERP en français
+# ERxP, l'assistant conversationnel de votre ERP
 
-Posez une question métier, obtenez un tableau ou un graphique tiré de votre base, puis envoyez-le ou programmez-le en rapport.
+Posez une question métier en français. ERxP lit la base de votre ERP et répond par un tableau, un graphique ou un dossier de suivi. Il peut ensuite vous l'envoyer en rapport ou vous prévenir par WhatsApp quand quelque chose de nouveau apparaît.
 
 > Ce dépôt présente le produit. Le code source n'est pas publié.
+> Toutes les captures viennent d'une base de démonstration : entreprises et chiffres sont fictifs.
 
-![Survol d'un code ERP](images/survol.jpg)
+![Une question, un tableau, un graphique](videos/question.gif)
 
-## Ce que fait ERxP
+**Sommaire** : [Pour qui](#pour-qui) · [Interroger](#interroger) · [Suivre un dossier](#suivre-un-dossier) · [Comprendre et comparer](#comprendre-et-comparer) · [Tableaux de bord et rapports](#tableaux-de-bord-et-rapports) · [Alertes WhatsApp](#alertes-whatsapp) · [Agents](#agents) · [Sur iPhone](#sur-iphone) · [Technique](#technique) · [Mon offre](#mon-offre)
 
-- **Questions en français** : pas de menu, pas de filtre à régler. Les questions fréquentes sont rangées par métier (direction, commercial, production, achats et stock) et se lancent d'un clic.
-- **Requêtes enregistrées** : une question déjà posée est rejouée directement sur la base, sans appel au modèle. Les valeurs de la question (code article, client, mois, année, durée…) sont reconnues et remplacées dans la requête.
-- **Tableaux et graphiques** : courbe, barres ou camembert, au choix, mémorisé par question.
-- **Choix et ordre des colonnes** : on coche ce qu'on veut voir et on les range ; le choix est repris dans les PDF, les e-mails et les rapports.
-- **Rapports composés** : plusieurs questions enregistrées assemblées en blocs, avec des périodes glissantes, un PDF et un envoi programmé.
-- **PDF et e-mail** : chaque réponse s'exporte en PDF ou se programme (« Automatiser »), avec aperçu avant envoi.
-- **Lecture d'abord** : la base est interrogée en lecture seule ; la modification de petits champs texte est désactivée par défaut et demande une confirmation.
-- **Sur iPhone** : même application, adaptée à l'écran.
+## Pour qui
 
-## Choisir ses colonnes
+Les PME industrielles qui ont leurs données dans un ERP, mais attendent un export Excel ou un développement spécifique pour en tirer une réponse.
 
-Au-delà de sept colonnes, les six premières sont affichées ; le bouton « Colonnes » permet de cocher, décocher et ordonner. Quand des colonnes sont masquées, les PDF et les rapports le mentionnent.
+| Métier | Exemples de questions |
+|---|---|
+| Direction, finance | Qui nous doit le plus d'argent en retard ? Chiffre d'affaires des douze derniers mois ? |
+| Commercial | Quels gros clients n'ont plus commandé ? Quels clients relancer ? |
+| Production | Quels ordres de fabrication sont en retard ? Que nous coûte la non-qualité ? |
+| Achats, stock | Quels fournisseurs sont en retard ? Combien d'argent dort en stock ? |
 
-![Choix des colonnes](images/pc-colonnes.jpg)
+Les règles propres à l'entreprise (ce qu'est un retard, un stock dormant) sont définies avec elle.
 
-## Composer un rapport
+## Interroger
 
-Chaque bloc reprend une question enregistrée : chiffre, liste ou graphique, largeur, période. Une période « glissante » met le rapport à jour à chaque envoi. Un rapport peut être enregistré, exporté en PDF ou programmé (chaque jour, semaine, mois, ou une fréquence personnalisée).
+- **En français**, sans menu ni filtre à régler. Une question peut compléter la précédente.
+- **Demandes prêtes par métier**, lancées d'un clic.
+- **Demandes enregistrées** : rejouées directement sur la base. Code article, client, mois ou durée sont reconnus et remplacés.
+- **Tableaux et graphiques** : courbe, barres ou camembert.
+- **Colonnes au choix**, y compris des colonnes d'autres tables liées, sans écrire de SQL.
+- **Transparence** : les données lues et les filtres sont indiqués sous la réponse, la requête est consultable.
+- **Export** PDF et CSV.
 
-![Composer un rapport](images/pc-rapport.jpg)
+![Ajouter des colonnes d'autres tables](images/pc-colonnes-liees.jpg)
 
-Aperçu du rapport tel qu'il sera envoyé :
+## Suivre un dossier
 
-![Aperçu du rapport](images/pc-rapport-apercu.jpg)
+« Où en est l'OF OF000083 ? » : ERxP remonte la chaîne (commande, composants, achats, stock), signale ce qui bloque et propose la prochaine étape. Le même suivi existe pour les commandes clients, les commandes fournisseurs et les factures.
 
-## Modifier une donnée depuis le tableau
+![Suivi d'un ordre de fabrication](videos/suivi-of.gif)
 
-Lecture seule par défaut. Dans les réglages, on autorise colonne par colonne la modification de petits champs texte (libellés, notes, adresses). Chaque changement demande une confirmation.
+## Comprendre et comparer
 
-![Réglages des colonnes modifiables](images/pc-reglages.jpg)
-![Confirmation avant modification](images/pc-confirm.jpg)
+**« Pourquoi ? »** décompose un résultat selon plusieurs axes. Les phrases affichées sont calculées à partir des lignes, pas rédigées par le modèle, et chacune renvoie à son chiffre.
 
-## Tous les résultats
+![Décomposer un résultat](videos/pourquoi.gif)
 
-Quand la liste affichée est raccourcie, une fenêtre paginée donne accès à l'ensemble.
+**Comparer deux périodes** : exercice précédent, six ou douze mois glissants, ou dates libres.
 
-![Tous les résultats](images/pc-tous.jpg)
+![Comparaison de périodes](images/pc-comparaison.jpg)
+
+## Tableaux de bord et rapports
+
+**Tableaux de bord par métier**, actualisés d'un clic, en plein écran si besoin, en clair ou en sombre.
+
+![Tableaux de bord](videos/tableau-de-bord.gif)
+
+**Rapports composés** : on glisse des demandes enregistrées sur la page, la mise en page se dessine seule. Le rapport s'exporte en PDF ou part par e-mail à la fréquence choisie.
+
+![Composer un rapport](videos/rapport.gif)
+
+<p>
+  <img src="images/pc-sombre.jpg" width="49%" alt="Tableau de bord en mode sombre">
+  <img src="images/pc-rapport-apercu.jpg" width="49%" alt="Aperçu d'un rapport avant envoi">
+</p>
+
+## Alertes WhatsApp
+
+Sur n'importe quelle réponse, « Surveiller » relit la demande à intervalle régulier (de 5 minutes à une fois par jour). Un message WhatsApp part **seulement quand un nouvel élément apparaît** : une commande en retard de plus, un OF qui dérape. Rien n'est envoyé si rien n'a changé.
+
+![Activer une alerte](videos/alerte-whatsapp.gif)
+
+Le numéro se règle dans l'application, avec un envoi de test. Les alertes se gèrent aujourd'hui depuis un iPhone ou un Mac.
+
+![Réglage du numéro](images/pc-reglages-alertes.jpg)
+
+## Agents
+
+ERxP embarque **OpenClaw**, installé vierge et séparé de tout le reste, qui transporte les alertes WhatsApp et héberge les agents.
+
+| Agent | Rôle | État |
+|---|---|---|
+| Alertes | Surveille une demande et prévient des nouveaux éléments | Disponible |
+| MailWatcher | Lit une boîte mail et résume les messages et leurs PDF joints. Lecture seule : il ne peut ni envoyer, ni supprimer, ni marquer comme lu | Prévu : écrit, à éprouver sur une boîte réelle |
+
+Gmail, Yahoo, iCloud, Outlook / Microsoft 365 et IMAP sont prévus pour MailWatcher.
 
 ## Sur iPhone
 
+La même application, adaptée à l'écran.
+
 <p>
-  <img src="images/iphone-accueil.jpg" width="250" alt="Accueil sur iPhone">
-  <img src="images/iphone-edition.jpg" width="250" alt="Modification d'une cellule sur iPhone">
-  <img src="images/iphone-tous.jpg" width="250" alt="Tous les résultats sur iPhone">
-</p>
-<p>
-  <img src="images/iphone-colonnes.jpg" width="250" alt="Choix des colonnes sur iPhone">
-  <img src="images/iphone-rapport.jpg" width="250" alt="Composer un rapport sur iPhone">
-  <img src="images/iphone-rapport-apercu.jpg" width="250" alt="Aperçu du rapport sur iPhone">
+  <img src="images/iphone-resultat.jpg" width="24%" alt="Résultat d'une question">
+  <img src="images/iphone-suivi.jpg" width="24%" alt="Suivi d'un ordre de fabrication">
+  <img src="images/iphone-tableau.jpg" width="24%" alt="Tableau de bord">
+  <img src="images/iphone-alerte.jpg" width="24%" alt="Activer une alerte">
 </p>
 
-## Exemples de questions
+## Technique
 
-- Chiffre d'affaires des douze derniers mois, mois par mois
-- Qui paie bien au-delà du délai accordé ?
-- Quels gros clients n'ont plus commandé depuis deux mois ?
-- Quels composants manquants bloquent le plus d'ordres de fabrication ?
-- Que nous coûte la non-qualité, par cause ?
-- Stock dormant depuis plus de 6 mois et valeur immobilisée
+```
+Question en français
+   → recherche parmi les demandes enregistrées
+   → sinon, requête SQL écrite par un modèle à partir du schéma utile
+   → exécution en lecture sur la base
+   → tableau, graphique, dossier, PDF, rapport ou alerte
+```
 
-## Principe
+| Élément | Choix |
+|---|---|
+| Interface | React, Vite, Tailwind |
+| Serveur | Node.js, Express |
+| Recherche des demandes et du schéma | Python, ChromaDB |
+| Bases | SQLite (démonstration), SAP SQL Anywhere 17 (ODBC) |
+| Modèle | Service cloud au choix, via une API (Claude aujourd'hui) |
+| Envois | E-mail (SMTP), WhatsApp (OpenClaw) |
 
-Question en français → recherche dans les requêtes enregistrées, ou génération SQL à partir du schéma → exécution sur la base → tableau, graphique, PDF ou rapport.
+### Vos données
 
-Le modèle peut tourner en local ; une API cloud est possible si la configuration l'autorise.
+- La base reste chez vous ; ERxP y lit.
+- La modification de petits champs texte (libellés, notes, adresses) est **désactivée par défaut**, autorisée colonne par colonne, avec confirmation.
+- Le modèle reçoit la question et la partie utile du schéma. Il peut aussi recevoir un extrait des résultats, pour la phrase de commentaire (désactivable) et pour les questions qui en suivent une autre.
+- Comptes utilisateurs et connexion obligatoire possibles.
 
-## État
+## Où en est le produit
 
-- Aujourd'hui : questions en langage naturel, requêtes enregistrées à variables, graphiques, choix des colonnes, rapports composés et programmés, PDF ; modification de petits champs texte désactivée par défaut. Démonstration sur base SQLite.
-- À valider avec un premier client : branchement sur une base réelle, envoi des e-mails.
-- Feuille de route : préparation de devis, commandes et OF, avec validation humaine.
+- **Fonctionne sur la base de démonstration** : tout ce qui est montré ci-dessus.
+- **À valider avec un premier client** : le branchement sur sa base réelle et ses règles métier.
+- **Prévu** : MailWatcher, et un modèle exécuté en local pour les entreprises qui ne veulent aucun service cloud.
 
-Les données et entreprises visibles dans les exemples sont fictives.
+## Mon offre
+
+Je suis Guillaume Mourer, développeur web (PHP, JavaScript, .NET, Linux) installé à Strasbourg, orienté conseil en intelligence artificielle (GM IA Solutions).
+
+Je déploie ERxP moi-même chez le client :
+
+1. **Cadrage** : les questions que vos équipes se posent vraiment, et vos règles métier.
+2. **Branchement** sur votre base et apprentissage de votre schéma et de votre vocabulaire.
+3. **Demandes, tableaux de bord et rapports** adaptés à chaque métier.
+4. **Prise en main**, puis ajustements à l'usage.
+
+Au-delà d'ERxP : questions en langage naturel sur vos données, automatisation de rapports et d'alertes, agents IA.
 
 ## Contact
 
