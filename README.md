@@ -42,9 +42,9 @@ Les règles propres à l'entreprise (ce qu'est un retard, un stock dormant) sont
 
 ## Comprendre et comparer
 
-**« Pourquoi ? »** décompose un résultat selon plusieurs axes. Les phrases affichées sont calculées à partir des lignes, pas rédigées par le modèle, et chacune renvoie à son chiffre.
+**« Analyser »** résume un résultat en quelques phrases : ce qu'il faut retenir et quoi traiter en premier. Les totaux et les parts sont calculés par le code, le modèle les rédige, et toute phrase citant un nombre absent des données est retirée. Les chiffres utilisés restent consultables ; le conseil reste à vérifier.
 
-![Décomposer un résultat](videos/pourquoi.gif)
+![Analyser un résultat](videos/analyse.gif)
 
 **Comparer deux périodes** : exercice précédent, six ou douze mois glissants, ou dates libres.
 
@@ -120,7 +120,7 @@ Question en français
 
 - La base reste chez vous ; ERxP y lit.
 - La modification de petits champs texte (libellés, notes, adresses) est **désactivée par défaut**, autorisée colonne par colonne, avec confirmation.
-- Le modèle reçoit la question et la partie utile du schéma. Il peut aussi recevoir un extrait des résultats, pour la phrase de commentaire (désactivable) et pour les questions qui en suivent une autre.
+- Le modèle reçoit la question et la partie utile du schéma. Il reçoit aussi des résultats, noms et montants compris, quand vous cliquez sur « Analyser », pour la phrase de commentaire (désactivable) et pour les questions qui en suivent une autre.
 - Comptes utilisateurs et connexion obligatoire possibles.
 
 ## Où en est le produit
