@@ -77,6 +77,8 @@ Depuis le suivi d'une commande client, d'un OF ou d'une offre, « Surveiller » 
 - ou **seulement les blocages** (retard, composant manquant, facture échue), et leur levée ; pour une offre, aussi son issue ;
 - en option, **l'alerte d'immobilité** : rien n'a bougé depuis 3, 5, 10, 15 ou 30 jours.
 
+![Surveiller un ordre de fabrication](videos/surveillance-dossier.gif)
+
 ### Alerte sur une demande
 
 Sur une réponse en tableau, « Surveiller » signale chaque **nouvel élément** : une commande en retard de plus, un OF qui dérape.
