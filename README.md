@@ -131,7 +131,12 @@ Question en français
 
 ## Mon offre
 
-Je suis Guillaume Mourer, développeur web (PHP, JavaScript, .NET, Linux) installé à Strasbourg, orienté conseil en intelligence artificielle (GM IA Solutions).
+Je suis Guillaume Mourer, développeur polyvalent installé à Strasbourg (GM IA Solutions).
+
+- **8 ans chez OC2I, éditeur d'ERP** : je connais de l'intérieur les données, les processus et les utilisateurs d'un ERP industriel.
+- **Tierce maintenance applicative** en .NET et Java.
+- **Presse** : PHP et JavaScript, sur des sites à haute disponibilité.
+- **Intelligence artificielle** : ces dernières années, veille et autoformation, en particulier appliquées à l'ERP, le domaine que je connais le mieux.
 
 Mes prestations ne se limitent pas à ERxP :
 
