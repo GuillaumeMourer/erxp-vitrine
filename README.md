@@ -69,7 +69,7 @@ Les règles propres à l'entreprise (ce qu'est un retard, un stock dormant) sont
 
 **Un dossier, une commande, un ordre de fabrication est particulièrement important pour vous ? Soyez alerté en temps réel de son avancement.**
 
-### Suivre un dossier
+### Alerte sur un dossier
 
 Depuis le suivi d'une commande client, d'un OF ou d'une offre, « Surveiller » envoie un message WhatsApp quand le dossier change :
 
@@ -77,7 +77,7 @@ Depuis le suivi d'une commande client, d'un OF ou d'une offre, « Surveiller » 
 - ou **seulement les blocages** (retard, composant manquant, facture échue), et leur levée ; pour une offre, aussi son issue ;
 - en option, **l'alerte d'immobilité** : rien n'a bougé depuis 3, 5, 10, 15 ou 30 jours.
 
-### Surveiller une demande
+### Alerte sur une demande
 
 Sur une réponse en tableau, « Surveiller » signale chaque **nouvel élément** : une commande en retard de plus, un OF qui dérape.
 
