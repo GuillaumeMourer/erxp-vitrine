@@ -77,14 +77,16 @@ Le numéro se règle dans l'application, avec un envoi de test. Les alertes se g
 
 ## Agents
 
-ERxP embarque **OpenClaw**, installé vierge et séparé de tout le reste, qui transporte les alertes WhatsApp et héberge les agents.
+ERxP embarque **OpenClaw**, installé vierge et séparé de tout le reste. Il transporte les alertes WhatsApp et héberge les agents.
 
-| Agent | Rôle | État |
+**Le socle est prêt pour déployer des agents autonomes : il reste à définir vos besoins.** Chaque agent reçoit seulement les outils utiles à sa mission.
+
+| Agent | Ce qu'il fait | Ses limites |
 |---|---|---|
-| Alertes | Surveille une demande et prévient des nouveaux éléments | Disponible |
-| MailWatcher | Lit une boîte mail et résume les messages et leurs PDF joints. Lecture seule : il ne peut ni envoyer, ni supprimer, ni marquer comme lu | Prévu : écrit, à éprouver sur une boîte réelle |
+| MailWatcher | Lit une boîte mail (Gmail, Yahoo, iCloud, Outlook / Microsoft 365, IMAP) et résume les messages et leurs PDF joints | Lecture seule : il ne peut ni envoyer, ni supprimer, ni marquer comme lu |
+| Calendar | Tient l'agenda des relances (clients, fournisseurs, offres, commandes, OF) et résume la journée ou la semaine : rendez-vous, chevauchements, créneaux libres | N'envoie rien et ne modifie rien dans l'ERP ; c'est vous qui enregistrez l'événement dans votre agenda |
 
-Gmail, Yahoo, iCloud, Outlook / Microsoft 365 et IMAP sont prévus pour MailWatcher.
+Les deux sont à configurer sur vos comptes et à éprouver avec vous avant la mise en service.
 
 ## Sur iPhone
 
@@ -115,19 +117,22 @@ Question en français
 | Bases | SQLite (démonstration), SAP SQL Anywhere 17 (ODBC) |
 | Modèle | Service cloud au choix, via une API (Claude aujourd'hui) |
 | Envois | E-mail (SMTP), WhatsApp (OpenClaw) |
+| Agents | OpenClaw embarqué : MailWatcher, Calendar |
 
 ### Vos données
 
 - La base reste chez vous ; ERxP y lit.
 - La modification de petits champs texte (libellés, notes, adresses) est **désactivée par défaut**, autorisée colonne par colonne, avec confirmation.
 - Le modèle reçoit la question et la partie utile du schéma. Il reçoit aussi des résultats, noms et montants compris, quand vous cliquez sur « Analyser », pour la phrase de commentaire (désactivable) et pour les questions qui en suivent une autre.
+- Les agents envoient au modèle ce qu'ils lisent pour vous répondre : messages, PDF joints, titres d'événements.
 - Comptes utilisateurs et connexion obligatoire possibles.
 
 ## Où en est le produit
 
 - **Fonctionne sur la base de démonstration** : tout ce qui est montré ci-dessus.
 - **À valider avec un premier client** : le branchement sur sa base réelle et ses règles métier.
-- **Prévu** : MailWatcher, et un modèle exécuté en local pour les entreprises qui ne veulent aucun service cloud.
+- **Prêt à adapter** : le socle d'agents, MailWatcher et Calendar, selon vos besoins.
+- **Prévu** : un modèle exécuté en local pour les entreprises qui ne veulent aucun service cloud.
 
 ## Mon offre
 
