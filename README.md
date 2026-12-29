@@ -156,7 +156,7 @@ Je suis Guillaume Mourer, développeur polyvalent installé à Strasbourg (GM IA
 
 - **8 ans chez OC2I, éditeur d'ERP** : je connais de l'intérieur les données, les processus et les utilisateurs d'un ERP industriel.
 - **3 ans de tierce maintenance applicative** en .NET et Java.
-- **5 ans dans la presse** : PHP et JavaScript, sur des sites à haute disponibilité.
+- **5 ans dans la presse** : développeur PHP et JavaScript sur des sites à haute disponibilité, puis chef de projet, notamment de l'équipe du Point chez SdV Plurimédia.
 - **Intelligence artificielle** : ces dernières années, veille et autoformation, en particulier appliquées à l'ERP, le domaine que je connais le mieux.
 
 Mes prestations ne se limitent pas à ERxP :
